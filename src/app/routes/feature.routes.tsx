@@ -1,5 +1,5 @@
 import type { RouteObject } from "react-router";
-import { ContactPage, LandingPage, ProjectsPage } from "@features";
+import { ContactPage, LandingPage, ProjectListPage } from "@features";
 
 export const featuresRoutes: RouteObject[] = [
     {
@@ -8,7 +8,7 @@ export const featuresRoutes: RouteObject[] = [
     },
     {
         path: "/projects",
-        element: <ProjectsPage />
+        element: <ProjectListPage />
     },
     {
         path: "/contact",

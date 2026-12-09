@@ -1,4 +1,2 @@
-import { routes } from "./appRoutes";
-import { featuresRoutes } from "./featuresRoute";
-
-export { routes, featuresRoutes }
+export * from "./app.routes";
+export * from "./feature.routes";

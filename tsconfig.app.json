@@ -24,14 +24,15 @@
 
     /* Paths */
     "paths": {
-      "@layouts": ["./src/app/layouts"],
-      "@providers": ["./src/app/providers"],
+      "@consts": ["./src/shared/consts/"],
+      "@layouts": ["./src/app/layouts/"],
+      "@providers": ["./src/app/providers/"],
       "@routes": ["./src/app/routes/"],
       "@features": ["./src/features/"],
       "@styles": ["./src/shared/styles/"],
       "@types": ["./src/shared/types/"],
-      "@components": ["./src/shared/components/"],
-      "@assets/*": ["./src/assets/*"]
+      "@contexts": ["./src/shared/contexts/"],
+      "@components": ["./src/shared/components/"]
     }
   },
   "include": ["src"]

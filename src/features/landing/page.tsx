@@ -12,7 +12,7 @@ export function LandingPage() {
     };
 
     return (
-        <main className="page page-landing">
+        <main id="page-landing" className="page">
             <TapeGroup />
             <div className="block">
                 <img className="block-banner" src="https://res.cloudinary.com/cloudinary-opentube/image/upload/v1792316547/error-200.png" alt="Under construction" draggable={false} />

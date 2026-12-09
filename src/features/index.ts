@@ -1,6 +1,5 @@
-import { ErrorPage } from "./error/page";
-import { LandingPage } from "./landing/page";
-import { ProjectsPage } from "./projects/page";
-import { ContactPage } from "./contact/page";
-
-export { ErrorPage, LandingPage, ProjectsPage, ContactPage }
+export * from "./contact/page";
+export * from "./error/page";
+export * from "./landing/page";
+export * from "./project/pages/list/page";
+export * from "./project/pages/view/page";

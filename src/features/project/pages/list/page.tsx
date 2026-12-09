@@ -1,10 +1,9 @@
 import { AlertHeader, PageHeader } from "@components";
-import { ProjectItem } from "./components/ProjectItem";
+import { ProjectItem } from "../../components/ProjectItem";
 import { useEffect, useState } from "react";
+import { ASSET_ROADBLOCK } from "@consts";
 
-const roadBlock = "https://res.cloudinary.com/practice-backend-cloudinary/image/upload/v1792316547/road-block.png";
-
-export function ProjectsPage() {
+export function ProjectListPage() {
     const [alert, setAlert] = useState(true);
 
     useEffect(() => {
@@ -15,18 +14,18 @@ export function ProjectsPage() {
     }, []);
 
     return (
-        <main className="page-projects">
+        <main id="page-project-list" className="page">
             <AlertHeader setState={setAlert} state={alert} label="This website is still under development.." />
             <PageHeader title="My Projects" />
             <ul className="project-list">
                 <ProjectItem
-                    imgSrc={roadBlock}
+                    imgSrc={ASSET_ROADBLOCK}
                     title="Spinly"
                     summary="Spin wheel, land on random results."
                     tags={["React", "Express", "Mongoose"]}
                 />
                 <ProjectItem
-                    imgSrc={roadBlock}
+                    imgSrc={ASSET_ROADBLOCK}
                     title="Finrum"
                     summary="Shelf manager for small businesses."
                     tags={["Typescript", "Express", "Mongoose"]}
