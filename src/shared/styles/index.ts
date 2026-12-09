@@ -7,3 +7,5 @@ import "./components/form/buttons.css";
 import "./components/notifications/modals.css";
 import "./components/navigations/navbar.css";
 import "./components/layouts/headers.css"
+
+import "./components/notifications/alerts.css"

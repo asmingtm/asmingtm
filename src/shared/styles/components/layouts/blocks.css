@@ -42,15 +42,16 @@
 /* Project Page - BLOCKS */
 
 :root{
-    --project-icon-size: 6em;
+    --project-icon-size: 4.6em;
 }
 
 .project-list{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     list-style-type: none;
     gap: 0.4em;
     padding-inline: 1em;
+    width: 100%;
 }
 .project-item{
     cursor: pointer;
@@ -66,6 +67,9 @@
     padding: 1em;
     border-radius: var(--bdr-radius);
     column-gap: 1em;
+    width: 100%;
+
+    transition: background var(--ani-delay);
 }
 .project-icon{
     grid-area: icon;
@@ -73,6 +77,8 @@
     height: var(--project-icon-size);
     border-radius: var(--bdr-radius);
     background: var(--clr-solid-reduced);
+
+    color: transparent;
 }
 .project-title{
     grid-area: title;
@@ -123,10 +129,11 @@
 .contact-list{
     display: flex;
     flex-direction: column;
+    align-items: center;
+
     padding-inline: 1em;
     max-width: 600px;
     gap: 1em;
-    margin-inline: auto;
 }
 .contact-item{
     display: grid;
@@ -140,6 +147,8 @@
     padding: 1em;
     column-gap: 1em;
     row-gap: 0.4em;
+
+    width: 100%;
 }
 .contact-icon{
     grid-area: icon;
@@ -170,8 +179,10 @@
 
 .social-list{
     display: flex;
+    justify-content: left;
     gap: 1em;
     padding: 1em;
+    width: 100%;
     max-width: 600px;
     margin-inline: auto;
 }
@@ -183,8 +194,13 @@
 
     padding: 1em;
     background: var(--clr-solid);
-    outline-color: var(--clr-primary);
+    border: var(--bdr-thick) dashed transparent;
     border-radius: var(--bdr-radius);
+    outline: none;
+    transition: border-color var(--ani-delay);
+}
+.social-item:focus{
+    border-color: var(--clr-primary);
 }
 .social-icon{
     font-size: 1.2em;

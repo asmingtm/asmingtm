@@ -1,7 +1,6 @@
 import { AlertHeader, PageHeader } from "@components";
 import { ProjectItem } from "../../components/ProjectItem";
 import { useEffect, useState } from "react";
-import { ASSET_ROADBLOCK } from "@consts";
 
 export function ProjectListPage() {
     const [alert, setAlert] = useState(true);
@@ -19,13 +18,16 @@ export function ProjectListPage() {
             <PageHeader title="My Projects" />
             <ul className="project-list">
                 <ProjectItem
-                    imgSrc={ASSET_ROADBLOCK}
                     title="Spinly"
                     summary="Spin wheel, land on random results."
                     tags={["React", "Express", "Mongoose"]}
                 />
                 <ProjectItem
-                    imgSrc={ASSET_ROADBLOCK}
+                    title="Fretly"
+                    summary="A guitar tab editor."
+                    tags={["NextJS", "Express", "Mongoose"]}
+                />
+                <ProjectItem
                     title="Finrum"
                     summary="Shelf manager for small businesses."
                     tags={["Typescript", "Express", "Mongoose"]}

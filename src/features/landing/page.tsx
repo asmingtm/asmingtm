@@ -23,7 +23,7 @@ export function LandingPage() {
                 <p className="btn-label">Return to profile</p>
                 <FaGithub className="btn-icon" />
             </a>
-            <button className="btn btn-float btn-solid" title="More info"  onClick={() => setModal("open")}>
+            <button id="button-info" className="btn btn-float btn-solid" title="More info"  onClick={() => setModal("open")}>
                 <FaInfo className="btn-icon" />
             </button>
             <InfoModal visibility={modal} closeAction={closeModal} />

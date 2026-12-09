@@ -7,10 +7,8 @@ export function InfoModal({ visibility, closeAction }: { visibility: ModalVisibi
             <div className="block">
                 <p className="block-title">Note</p>
                 <p className="block-summary">
-                    To be honest, at my level I do not need a portfolio, that's why: I am building this very slowly because I want to update it as I learn new stuff.
+                    At my level I do not need a portfolio. That's why I am building this very slowly & I want to update it as I learn new stuff.
                 </p>
-                <p className="block-summary">I will polish it as much as I can!</p>
-                <p className="block-summary">100% Asmin & 0% A.I.</p>
             </div>
             <div className="action-group">
                 <a href="https://github.com/asmingtm/portfolio" className="btn btn-solid">

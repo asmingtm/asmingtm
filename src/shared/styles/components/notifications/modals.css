@@ -5,6 +5,7 @@
     align-items: center;
     justify-content: center;
 
+    padding: 1em;
     gap: 0.5em;
 
     position: fixed;
@@ -40,6 +41,7 @@
 /* Variants */
 
 .modal > .block{
+    max-width: 400px;
     background: var(--clr-solid);
     padding-bottom: 1.5em;
     gap: 0.5em;

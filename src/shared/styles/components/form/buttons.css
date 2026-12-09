@@ -9,7 +9,7 @@
     padding: 0.8em;
     background: var(--clr-solid);
     border-radius: var(--bdr-radius);
-    border: var(--bdr-thick) solid transparent;
+    border: var(--bdr-thick) dashed transparent;
     outline: none;
     transition: all var(--ani-delay);
     text-decoration: none;
@@ -55,7 +55,7 @@
     background: var(--clr-primary-raised);
 }
 .btn-primary:focus{
-    border-color: var(--clr-primary);
+    border-color: white;
 }
 
 .btn-text{
@@ -72,7 +72,4 @@
 }
 .btn-float{
     position: absolute;
-    top: 1em;
-    right: 1em;
-    box-shadow: 2px 2px 10px hsl(0, 0%, 0%, 0.5);
 }

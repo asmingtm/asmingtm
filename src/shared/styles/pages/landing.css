@@ -3,26 +3,32 @@
     --tape-swing: cubic-bezier(0.37, 0, 0.63, 1);
     --tape-delay: 4s;
 }
-
-.page-landing{
-    position: relative;
+.page{
     display: flex;
     flex-direction: column;
+
+    overflow: auto;
+}
+#page-landing{
+    position: relative;
     align-items: center;
     justify-content: center;
     gap: 0.5em;
     width: 100%;
     height: 100%;
+
+}
+
+body:has(#page-landing){
     background: radial-gradient(
         var(--clr-solid),
         var(--clr-bgd),
         black
     );
-
 }
 
-.page-landing > .block .block-title{
-    font-family: 'Chalk';
+#page-landing > .block .block-title{
+    font-family: Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-shadow: 0 0 0 transparent;
     margin-bottom: 0.4em;
 }
@@ -89,8 +95,11 @@
     animation: swing-4 4.8s infinite var(--tape-swing);
 }
 
-body:has(.page-landing){
-    .navbar{
-        position: absolute;
-    }
+/* Info Button */
+
+#button-info{
+    border-radius: 50%;
+    
+    top: 0;
+    left: 0.8em;
 }

@@ -2,7 +2,7 @@ import { createBrowserRouter } from "react-router";
 import { AppProvider } from "@providers";
 import { AppLayout } from "@layouts";
 import { ErrorPage, ProjectViewPage } from "@features";
-import { featuresRoutes } from "@routes";
+import { featuresRoutes } from "./feature.routes";
 
 export const appRoutes = createBrowserRouter([
     {
